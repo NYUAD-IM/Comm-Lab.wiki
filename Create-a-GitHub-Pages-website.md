@@ -119,15 +119,15 @@ If successful, nothing should happen, and you can check that we've added a new r
 ![git add](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-add.png)
 - Now, we are ready to **commit** the green files (i.e. bundle them up together and give a name to the bundle, known as *commit message*). To do so, we type `git commit -m "adding index.html"`. In that case, *"adding index.html"* could have been anything, as long as it is between double-quotes ("") -e.g. *"adding temporary website page"*.
 ![git commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-commit.png)
-- Finally, we upload everything by typing `git push github master`! (you might be prompted to enter your username and password for GitHub).
+- Finally, we upload everything by typing `git push github master` (you might be prompted to enter your username and password for GitHub).
 ![git push](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-push.png)
 
-Done! You can now go back to your repository page on GitHub and you will see the uploaded file `index.html`!
+Done! You can now go back to your repository page on GitHub and you will see the uploaded file `index.html` after yo've refreshed!
 ![repo post first commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/repo-post-commit.png)
 
 ### 8. Visit your GitHub Pages website.
 
-And finally, you can visit directly `http://<your-github-username>.github.io` to see the contents of `index.html`! All the rest is just regular web development :)
+And finally, you can visit directly `http://<your-github-username>.github.io` (e.g.  to see the contents of `index.html`! All the rest is just regular web development :)
 
 ### 9. Adding more files
 
