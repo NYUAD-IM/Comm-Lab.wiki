@@ -103,7 +103,7 @@ In order to connect it to our repository online (the one created in step 2), we 
 
 Now, let's go back to our terminal and add that URL as a *remote*:
 
-`git remote add github <PASTE THE URL HERE>`
+`git remote add github <PASTE THE URL HERE>` (don't include the `<` and `>` characters)
 
 If successful, nothing should happen, and you can check that we've added a new remote by typing `git remote show` which should output `github`. We now have a connection between our local repository and our remote repository! The last thing we need to do, then, is to download the files that exist in our remote repository (our README and our License, if we've chosen one). The equivalent of `download` in Git is `pull`. So we type `git pull github master`, some processing happens and if we type `ls` (or `dir` in Windows), we can see the files we've downloaded (such as `README.md`).
 
@@ -114,11 +114,11 @@ If successful, nothing should happen, and you can check that we've added a new r
 **This is the typical git workflow to upload files**, which you'll most likely do over and over during the course of the semester.
 
 - First, we do `git status`, which shows us, in red, the **status** of which files are not ready to be uploaded and, in green, the files that are ready to be uploaded.
-- Then, we do `git add -A`, which tells git to **add** all of the modified/created/deleted files.
+- Then, we do `git add -A`, which tells git to **add** all of the modified/created/deleted files. Nothing should show up.
 - We can do `git status` again to see what has been added. Previous red files should now be green, since we've added them.
 ![git add](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-add.png)
 - Now, we are ready to **commit** the green files (i.e. bundle them up together and give a name to the bundle, known as *commit message*). To do so, we type `git commit -m "adding index.html"`. In that case, *"adding index.html"* could have been anything, as long as it is between double-quotes ("") -e.g. *"adding temporary website page"*.
-![git commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-commut.png)
+![git commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-commit.png)
 - Finally, we upload everything by typing `git push github master`! (you might be prompted to enter your username and password for GitHub).
 ![git push](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-push.png)
 
