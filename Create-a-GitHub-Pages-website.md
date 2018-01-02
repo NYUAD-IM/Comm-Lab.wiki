@@ -69,9 +69,9 @@ To make sure that we have git correctly installed, type `which git` (OSX) or `wh
 
 Now that we have Git installed, we need to *navigate to our working directory* (directory is another word for folder).
 
-In a nutshell, the terminal is a non-graphical representation of your desktop, which means that everything you can do o on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.), you can do in the terminal with your keyboard! Some of the important commands are `cd` which means *change directory*, and `ls` (OSX) or `dir` (WINDOWS) which means *show me the contents of the directory I am currently in.
+In a nutshell, the terminal is a non-graphical representation of your desktop, which means that everything you can do on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.), you can do in the terminal with your keyboard! Some of the important commands are `cd` which means *change directory*, and `ls` (OSX) or `dir` (WINDOWS) which means *show me the contents of the directory I am currently in.
 
-Assuming that our directory (`dummy-pages`) is inside the `CommLab`, which is inside `Spring2017` which is inside `Documents`, we usually start at *the top of the directory structure* (Home on OSX, C:\ on Windows).
+Assuming that our directory (`dummy-pages`) is inside the `CommLab`, which is inside `Spring2017` which is inside `Documents`, we usually start at *the top of the directory structure* (Home on OSX, C:\ on Windows). **The folder you created in step 2, inside which is the `index.html` file is probably somewhere else.**
 
 type `cd documents` and press `Enter`
 
