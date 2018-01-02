@@ -91,7 +91,7 @@ user@userdevice:~/classes/commlab/dummy-pages$
 ```
 Which means we're in the correct folder, because we can see the one `index.html` file that we created on step 3!
 
-Now comes the Git part (Windows users, make sure you're using Git Bash, and not Command Prompt). To **create a local repo**, type `git init` which should be followed by `Initialized empty Git repository in your-path/your-folder/.git/`. Then you can type `git status` to see what is currently taken into account by Git. With only one `index.html` file, you should see something like this:
+Now comes the Git part (Windows users, make sure you're using Git Bash, and not Command Prompt). To **create a local repo**, type `git init`, press `Enter`, and you should see `Initialized empty Git repository in your-path/your-folder/.git/`. Then you can type `git status` to see what is currently taken into account by Git. With only one `index.html` file, you should see something like this:
 
 ![git init and git status](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-init.png)
 
