@@ -22,7 +22,7 @@ Add a description if you want, perhaps along the lines of "This is the repositor
 Finally, you don't need to add a .gitignore, and [pick whatever license](https://choosealicense.com/) you want (I usually go with the Mozilla Public License 2.0).
 
 Once you click create, you should be redirected to your empty repository, which should look something like this:
-[!empty repository screenshot]()
+![empty repository screenshot](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/empty-repo.png)
 
 ### 3. Create your local website
 
@@ -42,7 +42,7 @@ First, create a folder in which you will be working on your website. This is goi
 ```
 
 If you open `index.html` with your browser, you should see something like this:
-[!first local webpage]()
+![first local webpage](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/local-website.png)
 
 Now that we have a local website, we need a local repository!
 
@@ -61,7 +61,7 @@ We are going to use *Git Bash* (Windows) / *Terminal* (OSX) for this, which I wi
 
 - on OSX
 
-![osx terminal](https://www.imore.com/sites/imore.com/files/styles/larger/public/field/image/2016/02/killall-terminal-command-screenshot.jpg?itok=xfaQOJbb)
+![osx terminal](http://www.discwizards.com/images/articleImages/terminal.png)
 
 To make sure that we have git correctly installed, type `which git` (OSX) or `where git` (WINDOWS) and press `Enter`. You should see something along the lines of `/Users/you-username/bin/git`. It's okay if it's not exactly the same. If nothing shows up, though this means you haven't properly installed Git! If you've opened your terminal window before installing Git, try quitting the window (not just closing it) and re-opening it again, then typing the above commands. Otherwise, I'd recommend the Installing Git section of [this video series](https://www.linkedin.com/learning/git-essential-training?trk=course_title).
 
@@ -69,7 +69,7 @@ To make sure that we have git correctly installed, type `which git` (OSX) or `wh
 
 Now that we have Git installed, we need to *navigate to our working directory* (directory is another word for folder).
 
-In a nutshell, the terminal is a non-graphical representation of your desktop, which means you can do everything you can do on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.) and more! Some of the important commands are `cd` which means *change directory*, and `ls` (OSX) or `dir` (WINDOWS) which means *show me the contents of the directory I am currently in.
+In a nutshell, the terminal is a non-graphical representation of your desktop, which means that everything you can do o on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.), you can do in the terminal with your keyboard! Some of the important commands are `cd` which means *change directory*, and `ls` (OSX) or `dir` (WINDOWS) which means *show me the contents of the directory I am currently in.
 
 Assuming that our directory (`dummy-pages`) is inside the `CommLab`, which is inside `Spring2017` which is inside `Documents`, we usually start at *the top of the directory structure* (Home on OSX, C:\ on Windows).
 
@@ -83,7 +83,7 @@ type `cd dummy-pages` and press `Enter`
 
 That's a lot of repetitive typing. We can get the same result with: `cd Documents/Spring2017/CommLab/dummy-pages`!
 
-To make sure that we are in the correct directory, we can type `ls` (OSX) or `dir` (WINDOWS) and you should see only
+To make sure that we are in the correct directory, we can type `ls` (OSX) or `dir` (WINDOWS) and you should see only:
 ```
 user@userdevice:~/classes/commlab/dummy-pages$ ls
 index.html
@@ -93,13 +93,13 @@ Which means we're in the correct folder, because we can see the one `index.html`
 
 Now comes the Git part (Windows users, make sure you're using Git Bash, and not Command Prompt). To **create a local repo**, type `git init` which should be followed by `Initialized empty Git repository in your-path/your-folder/.git/`. Then you can type `git status` to see what is currently taken into account by Git. With only one `index.html` file, you should see something like this:
 
-![git init and git status]()
+![git init and git status](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-init.png)
 
 ### 6. Link our local repository and our remote repository
 
 In order to connect it to our repository online (the one created in step 2), we need to get its URL from the main webpage. It should be `https://github.com/yourusername/yourusername.io.git`, but you can also find it on your repository page, here:
 
-![repository URL online]()
+![repository URL online](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/repo-url.png)
 
 Now, let's go back to our terminal and add that URL as a *remote*:
 
@@ -107,7 +107,7 @@ Now, let's go back to our terminal and add that URL as a *remote*:
 
 If successful, nothing should happen, and you can check that we've added a new remote by typing `git remote show` which should output `github`. We now have a connection between our local repository and our remote repository! The last thing we need to do, then, is to download the files that exist in our remote repository (our README and our License, if we've chosen one). The equivalent of `download` in Git is `pull`. So we type `git pull github master`, some processing happens and if we type `ls` (or `dir` in Windows), we can see the files we've downloaded (such as `README.md`).
 
-![git pull github master]()
+![git pull github master](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-pull.png)
 
 ### 7. Status / Add / Commit / Push
 
@@ -116,14 +116,14 @@ If successful, nothing should happen, and you can check that we've added a new r
 - First, we do `git status`, which shows us, in red, the **status** of which files are not ready to be uploaded and, in green, the files that are ready to be uploaded.
 - Then, we do `git add -A`, which tells git to **add** all of the modified/created/deleted files.
 - We can do `git status` again to see what has been added. Previous red files should now be green, since we've added them.
-![git add]()
+![git add](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-add.png)
 - Now, we are ready to **commit** the green files (i.e. bundle them up together and give a name to the bundle, known as *commit message*). To do so, we type `git commit -m "adding index.html"`. In that case, *"adding index.html"* could have been anything, as long as it is between double-quotes ("") -e.g. *"adding temporary website page"*.
-![git commit]()
+![git commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-commut.png)
 - Finally, we upload everything by typing `git push github master`! (you might be prompted to enter your username and password for GitHub).
-![git push]()
+![git push](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-push.png)
 
 Done! You can now go back to your repository page on GitHub and you will see the uploaded file `index.html`!
-![repo post first commit]()
+![repo post first commit](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/repo-post-commit.png)
 
 ### 8. Visit your GitHub Pages website.
 
