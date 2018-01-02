@@ -81,7 +81,7 @@ type `cd CommLab` and press `Enter`
 
 type `cd dummy-pages` and press `Enter`
 
-That's a lot of repetitive typing. We can get the same result with: `cd Documents/Spring2017/CommLab/dummy-pages`!
+That's a lot of repetitive typing. Next time, we can get the same result with: `cd Documents/Spring2017/CommLab/dummy-pages`!
 
 To make sure that we are in the correct directory, we can type `ls` (OSX) or `dir` (WINDOWS) and you should see only:
 ```
