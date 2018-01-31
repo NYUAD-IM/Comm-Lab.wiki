@@ -134,3 +134,6 @@ And finally, you can visit directly `http://<your-github-username>.github.io` (e
 Adding new files is just a matter of repeating steps 2 and 7!
 
 We create a new file in our text editor (`about.html`), we modify its contents to say something about us, we add it in git by navigating to our folder (if we're not there already), and then we go `git status`, `git add -A` (adds all files), `git commit -m "added about page"` (committing what we just did), `git push github master` (uploads the file) and it should be visible at `http://<your-github-username>.github.io/about.html`!
+
+### 10. Additional Resources
+- [What is GitHub Pages?](http://jmcglone.com/guides/github-pages/)
