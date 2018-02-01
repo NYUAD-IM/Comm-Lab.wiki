@@ -69,9 +69,9 @@ To make sure that we have git correctly installed, type `which git` (OSX) or `wh
 
 Now that we have Git installed, we need to *navigate to our working directory* (directory is another word for folder).
 
-In a nutshell, the terminal is a non-graphical representation of your desktop, which means that everything you can do on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.), you can do in the terminal with your keyboard! Some of the important commands are `cd` which means *change directory* (and it shows the current directory on the left hand-side), as well as `ls` (OSX) or `dir` (WINDOWS) which means *show me the contents of the directory I am currently in.
+In a nutshell, the terminal is a non-graphical representation of your desktop, which means that everything you can do on your desktop with your mouse (open directories, open files, create new files, go back to previous directories, etc.), you can do in the terminal with your keyboard! Some of the important commands are `cd` which means *change directory* (and it shows the current directory on the left hand-side), as well as `ls` (OSX) or `dir` (WINDOWS) which means show me the contents of the directory I am currently in.
 
-Assuming that our directory (`dummy-pages`) is inside the `CommLab`, which is inside `Spring2017` which is inside `Documents`, we usually start at *the top of the directory structure* (Home on OSX, C:\ on Windows). **The folder you created in step 2, inside which is the `index.html` file is probably somewhere else.**
+Assuming that our directory (`dummy-pages`) is inside `CommLab`, which is inside `Spring2017` which is inside `Documents`, we usually start at *the top of the directory structure* (Home on OSX, C:\ on Windows). **The folder you created in step 2, inside which is the `index.html` file is probably somewhere else.**
 
 type `cd documents` and press `Enter`
 
@@ -81,7 +81,7 @@ type `cd CommLab` and press `Enter`
 
 type `cd dummy-pages` and press `Enter`
 
-That's a lot of repetitive typing. Next time, we can get the same result with: `cd Documents/Spring2017/CommLab/dummy-pages`!
+That's a lot of repetitive typing. An easier approach to get the same result is to type `cd ` and then drag and drop the desired folder on top of the terminal. The path to this folder will populate and you will see something like this: `cd Documents/Spring2017/CommLab/dummy-pages`! Then press enter and you should be in the correct directory.
 
 To make sure that we are in the correct directory, we can type `ls` (OSX) or `dir` (WINDOWS) and you should see only:
 ```
