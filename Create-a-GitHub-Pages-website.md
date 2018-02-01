@@ -105,7 +105,7 @@ Now, let's go back to our terminal and add that URL as a *remote*:
 
 `git remote add github <PASTE THE URL HERE>` (don't include the `<` and `>` characters)
 
-If successful, nothing should happen, and you can check that we've added a new remote by typing `git remote show` which should output `github`. We now have a connection between our local repository and our remote repository! The last thing we need to do, then, is to download the files that exist in our remote repository (our README and our License, if we've chosen one). The equivalent of `download` in Git is `pull`. So we type `git pull github master`, some processing happens and if we type `ls` (or `dir` in Windows), we can see the files we've downloaded (such as `README.md`).
+If successful, nothing should happen, and you can check that we've added a new remote by typing `git remote show` which should output `github`. We now have a connection between our local repository and our remote repository! The next thing we need to do is download the files that exist in our remote repository (our README and our License, if we've chosen one). The equivalent of `download` in Git is `pull`. So we type `git pull github master`, some processing happens and if we type `ls` (or `dir` in Windows), we can see the files we've downloaded (such as `README.md`).
 
 ![git pull github master](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Git-Tutorial/git-pull.png)
 
