@@ -81,7 +81,7 @@ type `cd CommLab` and press `Enter`
 
 type `cd dummy-pages` and press `Enter`
 
-That's a lot of repetitive typing. An easier approach to get the same result is to type `cd ` and then drag and drop the desired folder on top of the terminal. The path to this folder will populate and you will see something like this: `cd Documents/Spring2017/CommLab/dummy-pages`! Then press enter and you should be in the correct directory.
+That's a lot of repetitive typing. An easier approach to get the same result is to type `cd ` followed by a space and then drag and drop the desired folder on top of the terminal. The path to this folder will populate and you should see something like this: `cd Documents/Spring2017/CommLab/dummy-pages`! Then press enter and you will have changed into that directory.
 
 To make sure that we are in the correct directory, we can type `ls` (OSX) or `dir` (WINDOWS) and you should see only:
 ```
